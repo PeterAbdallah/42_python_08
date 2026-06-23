@@ -2,7 +2,7 @@
 
 import importlib
 
-modules = {}
+modules: dict = {}
 DEPENDENCIES = ["numpy", "pandas", "matplotlib"]
 
 for dep in DEPENDENCIES:
@@ -51,8 +51,8 @@ if __name__ == "__main__":
         import numpy as np
         import pandas as pd
         import matplotlib.pyplot as plt
-    except ImportError:
-        np = pd = plt = None
+    except ImportError as e:
+        print(e)
 
     if np and pd and plt:
         print("Processing 1000 data points...")

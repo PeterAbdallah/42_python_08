@@ -86,7 +86,6 @@ def oracle() -> None:
         for m in missing:
             print(f"[WARN] Missing {m}")
         print("[ERROR] .env BADLY configured")
-
     else:
         print("[OK] All required variables present")
         print("[OK] .env file properly configured")
